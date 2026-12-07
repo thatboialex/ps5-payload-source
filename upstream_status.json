@@ -20,11 +20,8 @@
   "Kylin Core": {
     "repo": "aydencharles/kylin-core-release",
     "published": true,
-    "release_tag": "v2.0.0-community-lite",
-    "release_url": "https://github.com/aydencharles/kylin-core-release/releases/tag/v2.0.0-community-lite",
-    "prerelease": false,
-    "asset": "kylin-core.elf",
-    "version": "v2.0.0-community-lite"
+    "reason": "GitHub API HTTP 404 while checking selected release.",
+    "retained_previous_entry": true
   },
   "WBrowser": {
     "repo": "ps5xploit/WBrowser",
@@ -123,11 +120,11 @@
   "OnionHEN": {
     "repo": "aydencharles/onionHEN",
     "published": true,
-    "release_tag": "v1.0.0-beta2",
-    "release_url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta2",
+    "release_tag": "v1.0.0-beta3",
+    "release_url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta3",
     "prerelease": false,
     "asset": "OnionHEN.elf",
-    "version": "v1.0.0-beta2"
+    "version": "v1.0.0-beta3"
   },
   "ProsperoRadio": {
     "repo": "blackbearreloaded/ProsperoRadio",
