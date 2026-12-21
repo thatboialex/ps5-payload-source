@@ -121,11 +121,11 @@
     {
       "name": "OnionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf",
       "description": "PS5 homebrew enabler and Toolbox built on etaHEN, with cheats, overlays, payload management and background services.",
-      "version": "v1.0.0-beta9",
+      "version": "v1.0.0-beta10",
       "category": "System & Jailbreak",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
+      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b"
     }
   ]
 }
