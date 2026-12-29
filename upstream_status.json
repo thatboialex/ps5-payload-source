@@ -120,11 +120,11 @@
   "OnionHEN": {
     "repo": "aydencharles/onionHEN",
     "published": true,
-    "release_tag": "v1.0.0-beta10",
-    "release_url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta10",
+    "release_tag": "v1.1.0",
+    "release_url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.1.0",
     "prerelease": false,
     "asset": "OnionHEN.elf",
-    "version": "v1.0.0-beta10"
+    "version": "v1.1.0"
   },
   "ProsperoRadio": {
     "repo": "blackbearreloaded/ProsperoRadio",
